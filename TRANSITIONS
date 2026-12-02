@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraveCart | Food Discovery</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, sans-serif; }
+    body { background: #f8f9fa; color: #222; }
+
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      padding: 1rem 5%; background: #fff; border-bottom: 1px solid #ddd; gap: 0.75rem;
+    }
+    .logo { font-size: 1.4rem; font-weight: 800; color: #ff4757; text-decoration: none; }
+    nav { display: flex; gap: 1.2rem; order: 3; width: 100%; justify-content: center; }
+    nav a { text-decoration: none; color: #333; font-weight: 500; }
+    .btn { background: #ff4757; color: #fff; border: none; padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; }
+
+    main { width: min(92%, 1100px); margin: 1.5rem auto; }
+    .categories { display: flex; gap: 0.5rem; overflow-x: auto; margin: 1rem 0 2rem; }
+    .pill { background: #fff; border: 1px solid #ddd; padding: 0.4rem 1rem; border-radius: 20px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+      gap: clamp(1rem, 2.5vw, 1.5rem);
+    }
+
+    .card-box { container-type: inline-size; }
+    .card {
+      background: #fff; border-radius: 10px; overflow: hidden; border: 1px solid #e5e5e5;
+      display: flex; flex-direction: column; transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
+    .card img { width: 100%; height: 160px; object-fit: cover; }
+    .info { padding: 1rem; display: flex; flex-direction: column; gap: 0.4rem; flex: 1; }
+    .top { display: flex; justify-content: space-between; font-weight: 700; }
+    .rating { background: #2ed573; color: #fff; padding: 2px 6px; border-radius: 4px; font-size: 0.8rem; }
+    .meta { color: #666; font-size: 0.9rem; }
+
+    @container (min-width: 440px) {
+      .card { flex-direction: row; }
+      .card img { width: 40%; height: auto; }
+    }
+
+    @media (min-width: 768px) {
+      nav { order: 0; width: auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="#" class="logo">CraveCart</a>
+    <nav>
+      <a href="#categories">Categories</a>
+      <a href="#restaurants">Restaurants</a>
+      <a href="#offers">Offers</a>
+    </nav>
+    <button class="btn">Cart (2)</button>
+  </header>
+
+  <main>
+    <h2 id="categories">Food Categories</h2>
+    <div class="categories">
+      <span class="pill">Burgers</span>
+      <span class="pill">Pizza</span>
+      <span class="pill">Sushi</span>
+      <span class="pill">Biryani</span>
+      <span class="pill">Desserts</span>
+    </div>
+
+    <h2 id="restaurants" style="margin-bottom: 1rem;">Popular Restaurants</h2>
+    <section class="grid">
+      <div class="card-box"><article class="card">
+        <img src="https://unsplash.com" alt="Burger">
+        <div class="info">
+          <div class="top"><span>Smoky Burgers</span><span class="rating">★ 4.8</span></div>
+          <p class="meta">American • 25 min • Free Delivery</p>
+        </div>
+      </article></div>
+
+      <div class="card-box"><article class="card">
+        <img src="https://unsplash.com" alt="Pizza">
+        <div class="info">
+          <div class="top"><span>Napoli Pizza</span><span class="rating">★ 4.7</span></div>
+          <p class="meta">Italian • 30 min • $1.99 Delivery</p>
+        </div>
+      </article></div>
+
+      <div class="card-box"><article class="card">
+        <img src="https://unsplash.com" alt="Sushi">
+        <div class="info">
+          <div class="top"><span>Sakura Sushi</span><span class="rating">★ 4.9</span></div>
+          <p class="meta">Japanese • 35 min • Free Delivery</p>
+        </div>
+      </article></div>
+
+      <div class="card-box"><article class="card">
+        <img src="https://unsplash.com" alt="Biryani">
+        <div class="info">
+          <div class="top"><span>Royal Biryani</span><span class="rating">★ 4.6</span></div>
+          <p class="meta">Indian • 30 min • Free Delivery</p>
+        </div>
+      </article></div>
+
+      <div class="card-box"><article class="card">
+        <img src="https://unsplash.com" alt="Salad">
+        <div class="info">
+          <div class="top"><span>Green Bowl</span><span class="rating">★ 4.8</span></div>
+          <p class="meta">Healthy • 20 min • $1.49 Delivery</p>
+        </div>
+      </article></div>
+
+      <div class="card-box"><article class="card">
+        <img src="https://unsplash.com" alt="Dessert">
+        <div class="info">
+          <div class="top"><span>Sweet Cravings</span><span class="rating">★ 4.9</span></div>
+          <p class="meta">Bakery • 15 min • Free Delivery</p>
+        </div>
+      </article></div>
+    </section>
+  </main>
+
+</body>
+</html>

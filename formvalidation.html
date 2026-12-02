@@ -3,15 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Registration <Form></Form></title>
+    <title>Student Registration 
 </head>
 <body>
-    <h1>Student Registration Form</h1>
-    <label>Username:</label>
-    <input type="text" id="username" placeholder="Enter your name:"><br><br>
-    <label>Password:</label>
-    <input type="password" id="password" placeholder="Enter your password:"><br><br>
-    <label>Email:</label>
-    <input type="email" id="email" placeholder="Enter your email:"><br><br>
+   <h2>Student Registration Form</h2>
+   <form onsubmit="return validationForm();">
+    Username:<br/>
+    <input type="text" id="username" />
+    <p id="userError" class="error"></p>
+
+    Password:<br/>
+    <input type="password" id="password" />
+    <p id="passError" class="error"></p>
+
+    Eamil:<br/>
+    <input type="email" id="email" />
+    </form>
+    <p id="emailError" class="error"></p>
+
+    <button type="submit">Register</button>
+    <script src="email.js"></script>
+
 </body>
 </html>
