@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Creating an array of objects
+        let students=[
+            {name:"Ravi",age:20,marks:85},
+            {name:"Kiran",age:21,marks:90},
+            {name:"Sita",age:22,marks:78},
+            {name:"Raju",age:23,marks:88}
+        ];
+        //Displaying the array of objects
+        console.log(students);
+
+        let message=()=>"Hai";
+        document.write("<br>"+message());
+        let addition=(a,b)=>a+b;
+        document.write("<br>"+addition(30,20));
+
+        //find students who scored more than 70 marks
+        let  marks=[45,80,90,60,75];
+        let result=marks.filter(marks=>marks>70);
+        document.write(result); 
+        let result=marks.map(marks=>marks+5);
+
+        //reduce method
+        let total=marks.reduce((sum,marks)=>{
+            return sum+marks;
+        },0);
+        document.write("Total marks="+total);
+
+
+
+        
+      </script>  
+</body>
+</html>

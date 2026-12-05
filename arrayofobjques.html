@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        console.log(empdetails);
+        let empdetails=[
+            {empid:101,name:"Alice",salary:50000},
+            {empid:102,name:"Bob",salary:60000},
+            {empid:103,name:"Charlie",salary:70000}
+        ];
+        let salary=[50000,60000,70000];
+        let result=salary.filter(salary=>salary>30000);
+        document.write(result);
+
+        let salaryincreaseby10percent=salary.map(salary=>salary*1.1);
+        document.write("<br>"+salaryincreaseby10percent);
+
+        let total=salary.reduce((sum,salary)=>{
+            return sum+salary;
+        },0);
+        document.write("<br>Total salary="+total)
+
+    </script>
+    
+</body>
+</html>
